@@ -1,0 +1,9 @@
+{
+	"name": "muthyalaharikaadf",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "0ff446d5-2a00-483b-8208-a44608003a16",
+		"tenantId": "de92a1c8-7bc3-4a35-8b14-9129cb47ae04"
+	}
+}
